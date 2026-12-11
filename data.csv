@@ -1,0 +1,11 @@
+experience,skill,education,location,age,salary
+1,Python,Bachelor,Delhi,22,40000
+2,Python,Bachelor,Delhi,24,50000
+3,Java,Master,Bangalore,27,70000
+5,Data Science,Master,Bangalore,29,120000
+4,AWS,Bachelor,Hyderabad,28,100000
+6,DevOps,Master,Pune,31,130000
+7,AWS,Master,Bangalore,33,160000
+2,Java,Bachelor,Delhi,25,45000
+5,Python,Master,Pune,30,110000
+8,Data Science,PhD,Bangalore,35,200000
