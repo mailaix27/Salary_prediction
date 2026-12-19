@@ -5,7 +5,7 @@ import joblib
 
 app = FastAPI()
 
-model = joblib.load("/Project_salary/Salary_prediction/model/Salary_model_latest.pkl")
+model = joblib.load("./model/Salary_model_latest.pkl")
 
 
 class EmployeeInput(BaseModel):

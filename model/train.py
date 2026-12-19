@@ -28,7 +28,7 @@ from sklearn.metrics import mean_absolute_error, r2_score
 # MODEL VERSION CONFIGURATION
 # ==========================================
 
-MODEL_DIR = Path("/Project_salary/Salary_prediction/model")
+MODEL_DIR = Path("model")
 
 MODEL_DIR.mkdir(
     parents=True,
