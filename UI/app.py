@@ -1,7 +1,7 @@
 import streamlit as st
 import requests
 
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "http://192.168.1.20:8000/predict"
 
 st.title("Salary Prediction")
 
